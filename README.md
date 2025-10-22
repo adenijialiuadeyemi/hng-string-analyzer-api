@@ -1,6 +1,6 @@
 # String Analyzer API
 
-A RESTful API built with Node.js and Express that analyzes strings and computes various properties such as length, palindrome status, word count, unique characters, and character frequency. It supports filtering via query parameters and natural language. All logic is contained in a single `index.js` file — no database required.
+A RESTful API built with Node.js and Express that analyzes strings and computes various properties such as length, palindrome status, word count, unique characters, and character frequency. It supports filtering via query parameters and natural language.
 
 ---
 
@@ -62,7 +62,7 @@ None required.
 }
 ```
 
-Responses:
+# Responses:
 
 201 Created: Returns analyzed string data
 
@@ -87,7 +87,7 @@ Responses:
 
 **GET** `/strings`
 
-Query Parameters (optional):
+# Query Parameters (optional):
 
 is_palindrome=true|false
 
@@ -106,7 +106,7 @@ contains_character=character
 
 **GET** `/strings/filter-by-natural-language?query=your+query+here`
 
-Supported Queries:
+# Supported Queries:
 
 "all single word palindromic strings"
 
@@ -116,7 +116,7 @@ Supported Queries:
 
 "strings containing the letter z"
 
-Responses:
+# Responses:
 
 200 OK: Matching strings and interpreted filters
 
@@ -128,7 +128,7 @@ Responses:
 
 **DELETE** `/strings/:value`
 
-Responses:
+# Responses:
 
 204 No Content: Successfully deleted
 
